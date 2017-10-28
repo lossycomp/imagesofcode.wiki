@@ -52,9 +52,17 @@ Once CAPSTONE is installed:
 
 You must compile the **ELF Server Runner** to ARM. While you can do this in an ARM CPU computer such as a Raspberry Pi using CMake and Make, we did so using a cross-compile toolchain. The instructions to setup cross compilation [can be found here](https://blog.kitware.com/cross-compiling-for-raspberry-pi/)
 
+### Dependencies
+
+#### CAPSTONE
+
 ELFToBin depends on the CAPSTONE library. There is also a CAPSTONE distribution for Raspbian, so the process is very similar to Ubuntu. To install CAPSTONE follow [these instructions](http://www.capstone-engine.org/documentation.html). If you are in Raspbian Linux, you only have to run the following command:
 
 `$ sudo apt-get install libcapstone3 libcapstone-dev`
+
+#### ZeroMQ
+ELFToBin depends on the ZeroMQ library. To install ZeroMQ follow [these instructions](http://zeromq.org/area:download)
+
 
 Once CAPSTONE is installed:
 1. Go to the directory containing the **ELF Server Runner** project.
