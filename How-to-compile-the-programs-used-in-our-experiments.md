@@ -1,6 +1,6 @@
 # C++ Programs
 
-We used four C++ programs to perform the computations needed for our experiments:
+We used four C++ tools to perform the computations needed for our experiments:
 
 - **ELFModify**: Finds forgiving zones by randomly inserting bit flips in instructions.
 - **ELFToText**: Prints the code in an ELF file to ARM assembler text so a human can read it.
