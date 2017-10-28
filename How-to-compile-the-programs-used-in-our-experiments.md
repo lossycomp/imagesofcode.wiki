@@ -61,7 +61,11 @@ ELFToBin depends on the CAPSTONE library. There is also a CAPSTONE distribution 
 `$ sudo apt-get install libcapstone3 libcapstone-dev`
 
 #### ZeroMQ
-ELFToBin depends on the ZeroMQ library. To install ZeroMQ follow [these instructions](http://zeromq.org/area:download)
+ELFToBin depends on the ZeroMQ library. To install ZeroMQ follow [these instructions](http://zeromq.org/area:download). In Ubuntu or Raspbian, you might run the following commands:
+
+`sudo echo "deb http://download.opensuse.org/repositories/network:/messaging:/zeromq:/release-stable/Debian_9.0/ ./" >> /etc/apt/sources.list`
+`sudo wget https://download.opensuse.org/repositories/network:/messaging:/zeromq:/release-stable/Debian_9.0/Release.key -O- | sudo apt-key add`
+`sudo apt-get install libzmq3-dev`
 
 
 Once CAPSTONE is installed:
