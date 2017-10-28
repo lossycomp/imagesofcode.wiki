@@ -8,3 +8,5 @@ This wiki contains information regarding:
 - [How to repeat experiment 1: Size of Forgiving Zones](https://github.com/lossycomp/imagesofcode/wiki/How-to-repeat-experiment-1:-Size-of-Forgiving-Zones)
 - [How to repeat experiment 2: Compression Ratio](https://github.com/lossycomp/imagesofcode/wiki/How-to-repeat-experiment-2:-Compression-Ratio)
 - Description of our data
+
+If you have any problem repeating the experiments, please open an issue. We will try to solve a soon as possible.
