@@ -1,4 +1,4 @@
-We study seven programs from the [MiBench suite](http://vhosts.eecs.umich.edu/mibench/), a collection of representative embedded applications and libraries.
+Our dataset is composed by seven programs from the [MiBench suite](http://vhosts.eecs.umich.edu/mibench/), a collection of representative embedded applications and libraries.
 
 You must compile all the programs in our dataset to ARMv5 32-bits. This is because all our scripts expect this ISA. To make sure you are doing so, verify that CMake outputs this line `[INFO]: Compiler Flags: -marm`
 
