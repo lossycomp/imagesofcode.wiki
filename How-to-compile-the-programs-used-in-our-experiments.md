@@ -10,4 +10,4 @@ We used four C++ programs in our experiments:
 ## Compiling these programs
 
 ### Installing dependencies
-These programs depend on the CAPSTONE library.
+These programs depend on the CAPSTONE library. To install CAPSTONE follow (these instructions)[http://www.capstone-engine.org/documentation.html].
