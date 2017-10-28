@@ -2,7 +2,7 @@
 
 We used four C++ programs in our experiments:
 
-- **ELF Modify**: Finds forgiving zones by randomly inserting bit flips in instructions.
+- **ELFModify**: Finds forgiving zones by randomly inserting bit flips in instructions.
 - **ELFToText**: Prints the code in an ELF file to ARM assembler text so a human can read it.
 - **ELFToBinary**: Extract only the executable instructions from an ELF file to compress them. This is done because an ELF file also contains data, and our transformations only influence the code.
 - **ELF Server Runner**: This program receives an address and an input instruction and replaces the current instruction at that particular address with the input instruction. Then, it compares the program's output with the original program's output and reports the differences (if any). By iteratively calling this program and keeping only the modified version, is possible to modify more than one instruction at a time. 
@@ -29,7 +29,7 @@ ELFToText depends on the CAPSTONE library. To install CAPSTONE follow [these ins
 `$ sudo apt-get install libcapstone3 libcapstone-dev`
 
 Once CAPSTONE is installed:
-1. Go to the directory containing the **ELF Modify** project.
+1. Go to the directory containing the **ELFToText** project.
 2. Run CMake as follows:
 `cmake -DCMAKE_BUILD_TYPE=Debug -G "CodeBlocks - Unix Makefiles" /path/containing/project`
 3. Then run CMake build as follows: 
@@ -41,7 +41,7 @@ ELFToBin depends on the CAPSTONE library. To install CAPSTONE follow [these inst
 `$ sudo apt-get install libcapstone3 libcapstone-dev`
 
 Once CAPSTONE is installed:
-1. Go to the directory containing the **ELF Modify** project.
+1. Go to the directory containing the **ELFToBin** project.
 2. Run CMake as follows:
 `cmake -DCMAKE_BUILD_TYPE=Debug -G "CodeBlocks - Unix Makefiles" /path/containing/project`
 3. Then run CMake build as follows: 
