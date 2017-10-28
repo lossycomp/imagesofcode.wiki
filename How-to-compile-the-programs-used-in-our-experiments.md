@@ -17,4 +17,6 @@ The only external dependency is the CAPSTONE library. To install CAPSTONE follow
 
 `$ sudo apt-get install libcapstone3 libcapstone-dev`
 
+### Installing the ARM compiling toolchain
 
+In order to compile the **ELF Server Runner** you must use a ARM compiler. You can either compile this program in an ARM CPU computer such as a Raspberry Pi, or you can use a cross-compile toolchain. Ours can be found in this repository **HERE!!!!!!**. If you want to cross-compile, you will have to configure CMake to use this tool chain using this CMake toolchain file **HERE!!!!!!!!**. The instructions on how to do this can be found here
