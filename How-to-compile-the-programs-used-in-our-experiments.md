@@ -13,7 +13,7 @@ The following program **MUST** be compiled for ARM, as it is used to run the tra
 ## Compiling the programs
 
 ### Installing dependencies
-The only external dependency is the CAPSTONE library. To install CAPSTONE follow [these instructions](http://www.capstone-engine.org/documentation.html). If you are in Linux, this is achieved with the following command:
+The only external dependency is the CAPSTONE library. To install CAPSTONE follow [these instructions](http://www.capstone-engine.org/documentation.html). If you are in Ubuntu Linux, you only have to run the following command:
 
 `$ sudo apt-get install libcapstone3 libcapstone-dev`
 
