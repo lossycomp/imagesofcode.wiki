@@ -69,6 +69,7 @@ ELFToBin depends on the ZeroMQ library. To install ZeroMQ follow [these instruct
 
 `sudo apt-get install libzmq3-dev`
 
+### Build
 
 Once CAPSTONE is installed:
 1. Go to the directory containing the **ELF Server Runner** project.
