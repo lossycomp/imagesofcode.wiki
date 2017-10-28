@@ -1,6 +1,6 @@
 Our dataset is composed by seven programs from the [MiBench suite](http://vhosts.eecs.umich.edu/mibench/), a collection of representative embedded applications and libraries.
 
-You must compile all the programs in our dataset to ARMv5 32-bits. This is because all of our scripts expect this ISA. To make sure you are actually compiling for ARMv5 32-bits, verify that Dataset's project CMake outputs this line: 
+You must compile all the programs in our dataset to ARMv5 32-bits. This is because all of our scripts expect this ISA. To make sure you are actually compiling for ARMv5 32-bits, verify that CMake outputs this line when configuring the Dataset's project: 
 
 `[INFO]: Compiler Flags: -marm`
 
