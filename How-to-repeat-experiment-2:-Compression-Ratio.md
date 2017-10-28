@@ -12,7 +12,8 @@ To repeat experiment 2 of the paper, you may follow the next steps:
 
 4. Disassemble any program of our dataset using ElfToText using the following command `./elftotext datset_program datset_program.disam`. The result will be a text file. Is very important to name the output file equal to the input with the added `.disam` extension. This is how the ElfServerRunner knows which program to transform. This step can be done in any computer, not necessarily in an ARM one.
 
-5. Select a transformation script (`huffman.py`, `rle.py`, `lz77.py`, `truncation.py`) and pass as input to the script the resulting file from step 4 and the IP address of the ARM computing running the ElFServerRunner.
+5. Select a transformation script (`huffman.py`, `rle.py`, `lz77.py`, `truncation.py`) and pass as input to the script the resulting file from step 4 and the IP address of the ARM computing running the ElFServerRunner. This step can be done in any computer, not necessarily in an ARM one.
+
 
 6. Wait.
 
